@@ -1,0 +1,98 @@
+.section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 96px 24px;
+  border-top: 1px solid var(--border);
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 3rem;
+}
+
+.skillsCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 28px;
+}
+
+.skillsCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.skillsCard:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-md);
+}
+
+.skillsCard h3 {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: 0.02em;
+  margin-bottom: 28px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.skillBar {
+  margin-bottom: 22px;
+}
+
+.skillBar:last-child {
+  margin-bottom: 0;
+}
+
+.skillBar span {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.bar {
+  background: var(--surface-2);
+  border-radius: 999px;
+  overflow: hidden;
+  height: 8px;
+  position: relative;
+}
+
+.progress {
+  height: 100%;
+  width: 0;
+  border-radius: 999px;
+  transition: width 1.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+/* Couleurs sobres, pro (pas de dégradés criards) */
+.html { background: linear-gradient(90deg, #0ea5e9, #38bdf8); }
+.css  { background: linear-gradient(90deg, #0284c7, #0ea5e9); }
+.js   { background: linear-gradient(90deg, #0369a1, #0284c7); }
+.devops { background: linear-gradient(90deg, #8b5cf6, #a78bfa); }
+.soft1 { background: linear-gradient(90deg, #16a34a, #22c55e); }
+.soft2 { background: linear-gradient(90deg, #15803d, #16a34a); }
+.soft3 { background: linear-gradient(90deg, #166534, #15803d); }
+
+@media (max-width: 768px) {
+  .section {
+    padding: 64px 20px;
+  }
+  .section h2 {
+    font-size: 1.6rem;
+    margin-bottom: 2rem;
+  }
+  .skillsCard {
+    padding: 24px;
+  }
+}
