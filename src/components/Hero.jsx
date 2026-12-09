@@ -12,14 +12,14 @@ export default function Hero() {
 
         <h2>Salut, je suis</h2>
         <h1>Bienvenu Somé</h1>
-        <p>Développeur Web &amp; Génie Logiciel</p>
+        <p>Développeur logiciel |  Systèmes d’Information et Réseaux (SIR) | Laravel • PHP • Spring Boot • React • SQL | En développement vers DevSecOps | Data et IA</p>
 
         <div className={styles.heroButtons}>
           <a href="#projects" className={`${styles.btn} ${styles.primary}`}>
             Voir mes projets
           </a>
           <a
-            href="/cv/cv_bienvenu_some.pdf"
+            href="/cv/cv.pdf"
             download
             className={`${styles.btn} ${styles.secondary}`}
           >
